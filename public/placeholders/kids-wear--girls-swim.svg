@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Girls swim">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)">
+  <path d="M148 62 L156 128 M252 62 L244 128" fill="none" stroke="#4B2D53" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132 124 Q200 168 268 124 L274 196 Q262 226 232 238 L168 238 Q138 226 126 196Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M168 238 L232 238 Q252 290 256 300 L144 300 Q148 290 168 238Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 300 Q130 340 160 336 Q180 350 200 336 Q220 350 240 336 Q270 340 280 300Z" fill="#F8E8EC" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M130 124 Q200 168 270 124" fill="none" stroke="#4B2D53" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path transform="translate(200 190) scale(1.4)" d="M0 8 C-20 -6 -12 -22 0 -12 C12 -22 20 -6 0 8Z" fill="#B85D78" stroke="#4B2D53" stroke-width="3.5" stroke-linejoin="round"/><polygon points="112.0,235.0 114.4,240.7 120.6,241.2 115.9,245.3 117.3,251.3 112.0,248.1 106.7,251.3 108.1,245.3 103.4,241.2 109.6,240.7" fill="#B85D78" stroke="#4B2D53" stroke-width="3" stroke-linejoin="round"/><polygon points="288.0,241.0 290.4,246.7 296.6,247.2 291.9,251.3 293.3,257.3 288.0,254.1 282.7,257.3 284.1,251.3 279.4,247.2 285.6,246.7" fill="#B85D78" stroke="#4B2D53" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="338" cy="78" r="20" fill="#B85D78" fill-opacity=".9" stroke="#4B2D53" stroke-width="3.5"/></g></g>
+</svg>

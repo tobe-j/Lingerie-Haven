@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Girls nightwear">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)">
+  <path d="M146 76 Q120 70 108 100 Q130 118 150 108 Q162 98 168 90" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M254 76 Q280 70 292 100 Q270 118 250 108 Q238 98 232 90" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 76 Q200 112 254 76 L262 150 Q276 250 322 336 Q200 360 78 336 Q124 250 138 150Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 76 Q200 112 254 76" fill="none" stroke="#4B2D53" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M82 336 q15 14 30 2 q15 14 30 2 q15 14 30 0 q15 14 30 0 q15 14 30 2 q15 14 30 -2 q15 -2 30 -4" fill="none" stroke="#B85D78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path transform="translate(200 190) scale(1.5)" d="M0 8 C-20 -6 -12 -22 0 -12 C12 -22 20 -6 0 8Z" fill="#B85D78" stroke="#4B2D53" stroke-width="3.5" stroke-linejoin="round"/><polygon points="120.0,261.0 122.4,266.7 128.6,267.2 123.9,271.3 125.3,277.3 120.0,274.1 114.7,277.3 116.1,271.3 111.4,267.2 117.6,266.7" fill="#B85D78" stroke="#4B2D53" stroke-width="3" stroke-linejoin="round"/><polygon points="284.0,245.0 286.4,250.7 292.6,251.2 287.9,255.3 289.3,261.3 284.0,258.1 278.7,261.3 280.1,255.3 275.4,251.2 281.6,250.7" fill="#B85D78" stroke="#4B2D53" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M330 56 a22 22 0 1 0 16 36 a17 17 0 1 1 -16 -36z" fill="#B85D78" stroke="#4B2D53" stroke-width="3" stroke-linejoin="round"/></g></g>
+</svg>

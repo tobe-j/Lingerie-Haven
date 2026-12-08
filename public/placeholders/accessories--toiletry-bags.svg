@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Toiletry bags">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)">
+  <path d="M170 112 Q170 74 200 74 Q230 74 230 112" fill="none" stroke="#4B2D53" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 130 H330 L346 316 Q346 342 318 342 H82 Q54 342 54 316Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 130 H330 V164 H70Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 148 H318" fill="none" stroke-dasharray="4 6" stroke="#4B2D53" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="300" y="138" width="22" height="20" rx="6" fill="#B85D78" stroke="#4B2D53" stroke-width="3.5"/>
+  <path d="M120 236 H280 V292 H120Z" fill="#FFFCFA" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 276 Q164 248 180 268 Q198 248 216 276" fill="none" stroke="#B85D78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M104 126 V60 Q104 52 112 52 Q120 52 120 60 V126" fill="#FFFCFA" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 78 H120 M104 92 H120 M104 106 H120" fill="none" stroke="#B85D78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+</svg>

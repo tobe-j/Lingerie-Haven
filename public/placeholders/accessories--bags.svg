@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Bags">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)">
+  <path d="M142 128 Q142 52 200 52 Q258 52 258 128" fill="none" stroke="#4B2D53" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96 124 H304 Q330 124 334 150 L346 306 Q348 342 314 342 H86 Q52 342 54 306 L66 150 Q70 124 96 124Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M70 150 Q200 214 330 150 L334 150 L330 190 Q200 250 70 190Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M200 208 V238" fill="none" stroke="#4B2D53" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="200" cy="246" r="14" fill="#B85D78" stroke="#4B2D53" stroke-width="4"/>
+  <path d="M104 290 H296" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/></g></g>
+</svg>

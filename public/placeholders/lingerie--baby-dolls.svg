@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Baby dolls">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)">
+  <path d="M152 58 L150 128" fill="none" stroke="#4B2D53" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M248 58 L250 128" fill="none" stroke="#4B2D53" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 130 Q150 152 200 128 Q250 152 272 130 L278 182 H122Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M122 182 Q96 270 64 336 Q132 358 200 342 Q268 358 336 336 Q304 270 278 182Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 336 q17 16 34 4 q17 16 34 4 q17 16 34 0 q17 16 34 0 q17 16 34 4 q17 16 34 -4 q17 -2 34 -8" fill="none" stroke="#B85D78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M140 150 Q165 172 200 152 Q235 172 260 150" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(200 184) scale(1)"><path d="M0 0 l-17 -12 v24z M0 0 l17 -12 v24z" fill="#B85D78" stroke="#4B2D53" stroke-width="4" stroke-linejoin="round"/><circle r="5" fill="#4B2D53"/></g></g></g>
+</svg>

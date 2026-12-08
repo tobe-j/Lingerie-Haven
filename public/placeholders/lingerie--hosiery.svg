@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Hosiery">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)">
+    <path d="M200 44 H126 L132 130 Q138 200 142 262 Q144 290 124 300 Q84 318 88 344 Q94 358 120 358 H158 Q184 358 188 326 L198 204 Q200 192 200 180Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M154 100 Q162 210 170 316" fill="none" stroke="#B85D78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 9"/><g transform="translate(400 0) scale(-1 1)">
+    <path d="M200 44 H126 L132 130 Q138 200 142 262 Q144 290 124 300 Q84 318 88 344 Q94 358 120 358 H158 Q184 358 188 326 L198 204 Q200 192 200 180Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M154 100 Q162 210 170 316" fill="none" stroke="#B85D78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 9"/></g><path d="M126 44 H274 L272 80 H128Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" /><g transform="translate(200 62) scale(0.7)"><path d="M0 0 l-17 -12 v24z M0 0 l17 -12 v24z" fill="#B85D78" stroke="#4B2D53" stroke-width="4" stroke-linejoin="round"/><circle r="5" fill="#4B2D53"/></g></g></g>
+</svg>

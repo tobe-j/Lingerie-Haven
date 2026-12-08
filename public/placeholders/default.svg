@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Intimates">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)">
+  <path d="M200 120 Q200 84 226 84 Q252 84 252 108 Q252 126 232 134" fill="none" stroke="#4B2D53" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 140 L64 248 Q44 266 66 272 H334 Q356 266 336 248 L200 140Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120 272 H280" fill="none" stroke="#B85D78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path transform="translate(200 222) scale(1.7)" d="M0 8 C-20 -6 -12 -22 0 -12 C12 -22 20 -6 0 8Z" fill="#B85D78" stroke="#4B2D53" stroke-width="3.5" stroke-linejoin="round"/></g></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Sock">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)"><g transform="translate(-20 34) scale(0.9) rotate(-8 200 200)">
+    <path d="M150 62 H232 V226 Q234 256 282 272 Q332 290 324 332 Q318 352 284 352 H190 Q150 352 150 300Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M150 62 H232 V104 H150Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M150 124 H232 M150 142 H232" fill="none" stroke="#B85D78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M150 300 Q170 312 192 300" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(64 20) scale(0.9) rotate(6 200 200)">
+    <path d="M150 62 H232 V226 Q234 256 282 272 Q332 290 324 332 Q318 352 284 352 H190 Q150 352 150 300Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M150 62 H232 V104 H150Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M150 124 H232 M150 142 H232" fill="none" stroke="#B85D78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M150 300 Q170 312 192 300" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+</svg>

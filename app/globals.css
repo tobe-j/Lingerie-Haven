@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Carried over from the original <style> block. */
+body {
+  background-color: #fbf7f5;
+  color: #241f23;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.serif-title {
+  font-family: "Cormorant Garamond", serif;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.nav-dropdown:hover .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}

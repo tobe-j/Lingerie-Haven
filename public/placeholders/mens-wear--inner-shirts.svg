@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Inner shirts">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)">
+  <path d="M142 70 Q200 112 258 70 L336 126 L304 176 L274 154 L274 336 H126 L126 154 L96 176 L64 126Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M142 70 Q200 112 258 70" fill="none" stroke="#4B2D53" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M148 84 Q200 122 252 84" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M126 154 L96 176 M274 154 L304 176" fill="none" stroke="#4B2D53" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</svg>

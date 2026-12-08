@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Boys pyjamas">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)"><g transform="translate(56 -26) scale(0.72) rotate(0 200 200)">
+    <path d="M144 68 L200 118 L256 68 L330 116 L304 170 L272 148 L272 330 H128 L128 148 L96 170 L70 116Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M144 68 L200 118 L256 68 L240 62 L200 98 L160 62Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M200 118 V330" fill="none" stroke="#4B2D53" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="200" cy="160" r="6" fill="#B85D78" stroke="#4B2D53" stroke-width="3"/><circle cx="200" cy="210" r="6" fill="#B85D78" stroke="#4B2D53" stroke-width="3"/><circle cx="200" cy="260" r="6" fill="#B85D78" stroke="#4B2D53" stroke-width="3"/>
+    <polygon points="160.0,189.0 162.9,196.0 170.5,196.6 164.7,201.5 166.5,208.9 160.0,204.9 153.5,208.9 155.3,201.5 149.5,196.6 157.1,196.0" fill="#B85D78" stroke="#4B2D53" stroke-width="3" stroke-linejoin="round"/><polygon points="240.0,225.0 242.9,232.0 250.5,232.6 244.7,237.5 246.5,244.9 240.0,240.9 233.5,244.9 235.3,237.5 229.5,232.6 237.1,232.0" fill="#B85D78" stroke="#4B2D53" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(87.99999999999999 170) scale(0.56) rotate(0 200 200)">
+    <path d="M124 60 H276 L290 150 L284 340 H214 L200 190 L186 340 H116 L110 150Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M124 60 H276 V84 H124Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" /><path d="M124 96 H276" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+    <polygon points="150.0,180.0 152.6,186.4 159.5,186.9 154.3,191.4 155.9,198.1 150.0,194.5 144.1,198.1 145.7,191.4 140.5,186.9 147.4,186.4" fill="#B85D78" stroke="#4B2D53" stroke-width="3" stroke-linejoin="round"/><polygon points="252.0,220.0 254.6,226.4 261.5,226.9 256.3,231.4 257.9,238.1 252.0,234.5 246.1,238.1 247.7,231.4 242.5,226.9 249.4,226.4" fill="#B85D78" stroke="#4B2D53" stroke-width="3" stroke-linejoin="round"/></g></g></g>
+</svg>

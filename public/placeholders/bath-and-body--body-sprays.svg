@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Body sprays">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)">
+  <path d="M146 150 H246 V332 Q246 350 228 350 H164 Q146 350 146 332Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M146 150 Q146 116 196 112 Q246 116 246 150Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M170 112 V86 H224 V112" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" /><path d="M224 96 H252" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M164 206 H228 V288 H164Z" fill="#FFFCFA" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M184 270 Q196 226 208 270" fill="none" stroke="#B85D78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="270" cy="92" r="4" fill="#B85D78"/><circle cx="292" cy="76" r="5" fill="#4B2D53" fill-opacity=".5"/><circle cx="296" cy="104" r="4" fill="#B85D78"/><circle cx="318" cy="90" r="6" fill="#4B2D53" fill-opacity=".4"/><circle cx="330" cy="118" r="4" fill="#B85D78"/><circle cx="276" cy="124" r="4" fill="#4B2D53" fill-opacity=".4"/></g></g>
+</svg>

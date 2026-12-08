@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Boxers">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFCFA"/><stop offset="1" stop-color="#F3EBE8"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="752" fill="none" stroke="#E7DCD8" stroke-width="2"/>
+<ellipse cx="300" cy="568" rx="150" ry="10" fill="#241627" fill-opacity=".06"/>
+<g transform="translate(100 188)"><g transform="translate(200 204) scale(1.1) translate(-200 -200)">
+  <path d="M96 92 H304 L316 192 Q312 270 320 340 H230 L200 246 L170 340 H80 Q88 270 84 192Z" fill="#E8BEC9" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 92 H304 L307 124 H93Z" fill="#F3EBE8" stroke="#4B2D53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M96 108 H304" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+  <path d="M200 124 V190 Q200 206 214 206" fill="none" stroke="#4B2D53" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M104 150 L176 164 M296 150 L224 164" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><path d="M104 190 L176 204 M296 190 L224 204" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><path d="M92 230 L170 244 M308 230 L230 244" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><path d="M92 270 L170 284 M308 270 L230 284" fill="none" stroke="#B85D78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/></g></g>
+</svg>
